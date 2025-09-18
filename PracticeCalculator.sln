@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PracticeCalculator", "PracticeCalculator\PracticeCalculator.csproj", "{39D577CB-FD38-4656-AFB7-11122055858D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PracticeCalculator.Tests", "Calculator.Tests\PracticeCalculator.Tests.csproj", "{B95D6843-7DA0-43DC-9B59-B3E992A1CDA3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{39D577CB-FD38-4656-AFB7-11122055858D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39D577CB-FD38-4656-AFB7-11122055858D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39D577CB-FD38-4656-AFB7-11122055858D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39D577CB-FD38-4656-AFB7-11122055858D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B95D6843-7DA0-43DC-9B59-B3E992A1CDA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B95D6843-7DA0-43DC-9B59-B3E992A1CDA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B95D6843-7DA0-43DC-9B59-B3E992A1CDA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B95D6843-7DA0-43DC-9B59-B3E992A1CDA3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E5843B5B-9E7C-4A61-8CBE-FC27C59CE4D1}
+	EndGlobalSection
+EndGlobal
